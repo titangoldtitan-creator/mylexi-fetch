@@ -7,6 +7,8 @@ on:
   workflow_dispatch:
     inputs:
       list: { description: "list file name in lists/ (without .txt)", required: true, default: "probe" }
+permissions:
+  contents: write
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -35,6 +37,15 @@ jobs:
           done < "lists/$LIST.txt"
           cat out/_status.md >> "$GITHUB_STEP_SUMMARY"
           cat out/_status.md
+      - name: Publish zip to branch results
+        run: |
+          cd out && zip -qr "../$list.zip" . && cd ..
+          git fetch -q origin results:results 2>/dev/null || true
+          git checkout -q results 2>/dev/null || git checkout -q --orphan results
+          git rm -rq --cached . >/dev/null 2>&1 || true
+          mkdir -p results && mv "$list.zip" results/ && cp out/_status.md "results/$list.status.md"
+          git add results/
+          git -c user.name=fetch-bot -c user.email=noreply@github.com commit -qm "results: $list" && git push -q origin results
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ env.list }}
