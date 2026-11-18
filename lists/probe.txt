@@ -1,12 +1,13 @@
 VA https://law.lis.virginia.gov/
 WI https://docs.legis.wisconsin.gov/statutes/statutes
 OR https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx
-IL https://www.ilga.gov/legislation/ilcs/ilcs.asp
+IL https://www.ilga.gov/Legislation/ILCS/Chapters
 MA https://malegislature.gov/Laws/GeneralLaws
 OH https://codes.ohio.gov/ohio-revised-code
 UT https://le.utah.gov/xcode/code.html
-MI https://www.legislature.mi.gov/Laws/MCL
-NJ https://lis.njleg.state.nj.us/nxt/gateway.dll
+MI https://www.legislature.mi.gov/Laws/ChapterIndex
+NJ https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu
 NC https://www.ncleg.gov/Laws/GeneralStatutes
 NV https://www.leg.state.nv.us/NRS/
 NY https://www.nysenate.gov/legislation/laws/EXC/1
+# rerun 1113
