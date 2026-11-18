@@ -1,0 +1,2 @@
+NJ_cand1.html https://lis.njleg.state.nj.us/nxt/gateway.dll/Statutes?f=templates&fn=default.htm&vid=Publish:10.1048/Enu
+NJ_cand2.html https://www.njleg.state.nj.us/statutes
