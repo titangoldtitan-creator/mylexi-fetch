@@ -1,0 +1,40 @@
+name: fetch
+# Downloads official law files from a US GitHub runner.
+# lists/<name>.txt: one "LABEL URL" per line. Push a list to run it.
+on:
+  push:
+    paths: ["lists/**"]
+  workflow_dispatch:
+    inputs:
+      list: { description: "list file name in lists/ (without .txt)", required: true, default: "probe" }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch
+        run: |
+          set -u
+          LIST="${{ github.event.inputs.list }}"
+          if [ -z "$LIST" ]; then LIST=$(git diff --name-only HEAD~1 HEAD -- lists | head -1 | xargs -r basename | sed 's/\.txt$//'); fi
+          [ -z "$LIST" ] && LIST=probe
+          echo "list=$LIST" >> "$GITHUB_ENV"
+          mkdir -p out
+          echo "| label | http | bytes | url |" > out/_status.md
+          echo "|---|---|---|---|" >> out/_status.md
+          while read -r label url; do
+            [ -z "${label:-}" ] && continue
+            f="out/$(echo "$label" | tr '/ ' '__')"
+            code=$(curl -sS -L --retry 3 --retry-delay 5 --max-time 600 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36" -o "$f" -w '%{http_code}' "$url" || echo ERR)
+            size=$(stat -c %s "$f" 2>/dev/null || echo 0)
+            echo "| $label | $code | $size | $url |" >> out/_status.md
+            sleep 1
+          done < "lists/$LIST.txt"
+          cat out/_status.md >> "$GITHUB_STEP_SUMMARY"
+          cat out/_status.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.list }}
+          path: out/
+          retention-days: 14
