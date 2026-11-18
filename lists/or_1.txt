@@ -1,0 +1,3 @@
+OR_ORS_index.html https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx
+OR_ORS_TitlesChapters.pdf https://www.oregonlegislature.gov/bills_laws/BillsLawsEDL/ORS_TitlesChapters.pdf
+OR_Constitution.html https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx

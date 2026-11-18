@@ -1,0 +1,6 @@
+MA_GeneralLaws.html https://malegislature.gov/Laws/GeneralLaws
+MA_PartI.html https://malegislature.gov/Laws/GeneralLaws/PartI
+MA_PartII.html https://malegislature.gov/Laws/GeneralLaws/PartII
+MA_PartIII.html https://malegislature.gov/Laws/GeneralLaws/PartIII
+MA_PartIV.html https://malegislature.gov/Laws/GeneralLaws/PartIV
+MA_Constitution.html https://malegislature.gov/Laws/Constitution
