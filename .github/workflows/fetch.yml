@@ -10,7 +10,7 @@ on:
       lists: { description: "list names in lists/ (without .txt), space-separated", required: true, default: "probe" }
 permissions:
   contents: write
-concurrency: { group: fetch, cancel-in-progress: false }
+concurrency: { group: "fetch-${{ github.run_id }}", cancel-in-progress: false }
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -49,9 +49,12 @@ jobs:
           done
       - name: Publish to branch results
         run: |
-          git fetch -q origin results:results 2>/dev/null || true
-          git checkout -q results 2>/dev/null || git checkout -q --orphan results
-          git rm -rq --cached . >/dev/null 2>&1 || true
-          mkdir -p results && cp zips/* results/
-          git add results/
-          git -c user.name=fetch-bot -c user.email=noreply@github.com commit -qm "results: $LISTS" && git push -q origin results
+          mkdir -p /tmp/z && cp zips/* /tmp/z/
+          for i in 1 2 3 4 5 6 7 8; do
+            if git fetch -q origin results 2>/dev/null; then git checkout -q -B results FETCH_HEAD; else git checkout -q --orphan results; git rm -rq --cached . >/dev/null 2>&1 || true; fi
+            mkdir -p results && cp /tmp/z/* results/ && git add results/
+            git -c user.name=fetch-bot -c user.email=noreply@github.com commit -qm "results: $LISTS" || exit 0
+            git push -q origin results && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
