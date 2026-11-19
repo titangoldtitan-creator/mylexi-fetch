@@ -1,0 +1,10 @@
+MI_pdf_chap750 https://www.legislature.mi.gov/documents/mcl/pdf/MCL-CHAP750.pdf
+MI_pdf_chap500 https://www.legislature.mi.gov/documents/mcl/pdf/MCL-CHAP500.pdf
+MI_pdf_chap333 https://www.legislature.mi.gov/documents/mcl/pdf/MCL-CHAP333.pdf
+MI_pdf_chap600 https://www.legislature.mi.gov/documents/mcl/pdf/MCL-CHAP600.pdf
+MI_pdf_chap257 https://www.legislature.mi.gov/documents/mcl/pdf/MCL-CHAP257.pdf
+MI_pdf_chap324 https://www.legislature.mi.gov/documents/mcl/pdf/MCL-CHAP324.pdf
+MI_pdf_chap380 https://www.legislature.mi.gov/documents/mcl/pdf/MCL-CHAP380.pdf
+MI_pdf_chap722 https://www.legislature.mi.gov/documents/mcl/pdf/MCL-CHAP722.pdf
+MI_pdf_chap168 https://www.legislature.mi.gov/documents/mcl/pdf/MCL-CHAP168.pdf
+MI_pdf_chap205 https://www.legislature.mi.gov/documents/mcl/pdf/MCL-CHAP205.pdf
