@@ -1,0 +1,3 @@
+WI_Constitution_unannotated https://docs.legis.wisconsin.gov/constitution/wi_unannotated
+WI_Constitution_unannotated_pdf https://docs.legis.wisconsin.gov/constitution/wi_unannotated.pdf
+WI_Constitution_LRB_pdf_2024 https://docs.legis.wisconsin.gov/misc/lrb/wisconsin_constitution_2024.pdf
