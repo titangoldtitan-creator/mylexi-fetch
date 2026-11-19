@@ -1,0 +1,35 @@
+| label | http | bytes | url | title | flag |
+|---|---|---|---|---|---|
+| MA_GetChapters_P1_TI | 200 | 1331 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=1&code=I |  |  |
+| MA_GetChapters_P1_TII | 200 | 21123 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=2&code=II |  |  |
+| MA_GetChapters_P1_TIII | 200 | 2059 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=3&code=III |  |  |
+| MA_GetChapters_P1_TIV | 200 | 1462 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=4&code=IV |  |  |
+| MA_GetChapters_P1_TV | 200 | 592 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=5&code=V |  |  |
+| MA_GetChapters_P1_TVI | 200 | 1781 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=6&code=VI |  |  |
+| MA_GetChapters_P1_TVII | 200 | 10712 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=7&code=VII |  |  |
+| MA_GetChapters_P1_TVIII | 200 | 3197 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=8&code=VIII |  |  |
+| MA_GetChapters_P1_TIX | 200 | 10068 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=9&code=IX |  |  |
+| MA_GetChapters_P1_TX | 200 | 587 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=10&code=X |  |  |
+| MA_GetChapters_P1_TXI | 200 | 930 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=11&code=XI |  |  |
+| MA_GetChapters_P1_TXII | 200 | 4643 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=12&code=XII |  |  |
+| MA_GetChapters_P1_TXIII | 200 | 1085 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=13&code=XIII |  |  |
+| MA_GetChapters_P1_TXIV | 200 | 6603 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=14&code=XIV |  |  |
+| MA_GetChapters_P1_TXV | 200 | 13062 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=15&code=XV |  |  |
+| MA_GetChapters_P1_TXVI | 200 | 5177 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=16&code=XVI |  |  |
+| MA_GetChapters_P1_TXVII | 200 | 8268 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=17&code=XVII |  |  |
+| MA_GetChapters_P1_TXVIII | 200 | 1220 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=18&code=XVIII |  |  |
+| MA_GetChapters_P1_TXIX | 200 | 3366 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=19&code=XIX |  |  |
+| MA_GetChapters_P1_TXX | 200 | 5478 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=20&code=XX |  |  |
+| MA_GetChapters_P1_TXXI | 200 | 4904 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=21&code=XXI |  |  |
+| MA_GetChapters_P1_TXXII | 200 | 25055 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=1&titleId=22&code=XXII |  |  |
+| MA_GetChapters_P2_TI | 200 | 3895 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=2&titleId=23&code=I |  |  |
+| MA_GetChapters_P2_TII | 200 | 8898 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=2&titleId=24&code=II |  |  |
+| MA_GetChapters_P2_TIII | 200 | 2014 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=2&titleId=25&code=III |  |  |
+| MA_GetChapters_P3_TI | 200 | 5136 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=3&titleId=26&code=I |  |  |
+| MA_GetChapters_P3_TII | 200 | 5042 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=3&titleId=27&code=II |  |  |
+| MA_GetChapters_P3_TIII | 200 | 2255 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=3&titleId=28&code=III |  |  |
+| MA_GetChapters_P3_TIV | 200 | 6424 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=3&titleId=29&code=IV |  |  |
+| MA_GetChapters_P3_TV | 200 | 608 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=3&titleId=30&code=V |  |  |
+| MA_GetChapters_P3_TVI | 200 | 602 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=3&titleId=31&code=VI |  |  |
+| MA_GetChapters_P4_TI | 200 | 4460 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=4&titleId=32&code=I |  |  |
+| MA_GetChapters_P4_TII | 200 | 2867 | https://malegislature.gov/Laws/GeneralLaws/GetChaptersForTitle?partId=4&titleId=33&code=II |  |  |
