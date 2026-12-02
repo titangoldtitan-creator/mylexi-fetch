@@ -1,3 +1,6 @@
 | label | http | bytes | url | title | flag |
 |---|---|---|---|---|---|
-| NJ_root.html | 200 | 38089 | https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu | N.J. Legislative Statutes |  |
+| NJS_STATUTES | 200 | 41494425 | https://pub.njleg.gov/statutes/STATUTES-TEXT.zip |  |  |
+| NJS_README | 200 | 874 | https://pub.njleg.gov/statutes/_READ_ME.txt |  |  |
+| NJS_CONST | 200 | 86969 | https://pub.njleg.gov/statutes/NJCONST-TEXT.zip |  |  |
+| NJS_LCTOC | 200 | 960484 | https://pub.njleg.gov/statutes/LCTOC-TEXT.zip |  |  |
