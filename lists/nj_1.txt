@@ -1,1 +1,4 @@
-NJ_root.html https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu
+NJS_STATUTES https://pub.njleg.gov/statutes/STATUTES-TEXT.zip
+NJS_README https://pub.njleg.gov/statutes/_READ_ME.txt
+NJS_CONST https://pub.njleg.gov/statutes/NJCONST-TEXT.zip
+NJS_LCTOC https://pub.njleg.gov/statutes/LCTOC-TEXT.zip
