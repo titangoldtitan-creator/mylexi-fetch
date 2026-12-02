@@ -1,0 +1,4 @@
+AK_const_pdf https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+AK_statutes_js https://www.akleg.gov/scripts/statutes.js
+AK_const_page https://akleg.gov/constitution.php
+AK_titles_page https://www.akleg.gov/basis/statutes.asp
