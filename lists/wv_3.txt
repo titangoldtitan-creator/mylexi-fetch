@@ -1,0 +1,9 @@
+WV3_js https://code.wvlegislature.gov/wp-content/themes/decreechildtheme/js/javascript.js
+WV3_art_1-1 https://code.wvlegislature.gov/1-1/
+WV3_art_5A-1 https://code.wvlegislature.gov/5A-1/
+WV3_sec_1-1-1 https://code.wvlegislature.gov/1-1-1/
+WV3_sec_5A-1-1 https://code.wvlegislature.gov/5A-1-1/
+WV3_pdf_ch1 https://code.wvlegislature.gov/pdf/1/
+WV3_pdf_ch5A https://code.wvlegislature.gov/pdf/5A/
+WV3_pdf_art_1-1 https://code.wvlegislature.gov/pdf/1-1/
+WV3_const https://www.wvlegislature.gov/WVCODE/WV_CON.cfm
