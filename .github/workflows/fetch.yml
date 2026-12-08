@@ -1,6 +1,8 @@
 name: fetch
 # Downloads official law files from a US GitHub runner.
-# lists/<name>.txt: one "LABEL URL" per line. Every list changed in a push is fetched;
+# lists/<name>.txt: one "LABEL URL" per line, or "LABEL POST URL BODYFILE" (JSON body from
+# lists/bodies/BODYFILE). Optional line "#delay N" sets the pause between requests (seconds, default 0.5).
+# Every list changed in a push is fetched;
 # each result goes to branch `results` as results/<name>.zip (+ <name>.status.md).
 on:
   push:
@@ -29,19 +31,30 @@ jobs:
             o="out/$L"; mkdir -p "$o"
             echo "| label | http | bytes | url | title | flag |" > "$o/_status.md"
             echo "|---|---|---|---|---|---|" >> "$o/_status.md"
-            tr -d '\r' < "lists/$L.txt" | while read -r label url; do
+            DELAY=$(tr -d '\r' < "lists/$L.txt" | grep -oE '^#delay[[:space:]]+[0-9.]+' | head -1 | awk '{print $2}'); DELAY=${DELAY:-0.5}
+            tr -d '\r' < "lists/$L.txt" | while read -r label url body rest; do
               [ -z "${label:-}" ] && continue
               case "$label" in \#*) continue;; esac
+              method=GET; bodyfile=""
+              if [ "$url" = "POST" ]; then method=POST; url="$body"; bodyfile="lists/bodies/${rest:-}"
+                case "${rest:-}" in ""|*/*|*..*) echo "| $label | SKIP-bad-bodyfile | 0 | $url | | |" >> "$o/_status.md"; continue;; esac
+                [ -f "$bodyfile" ] || { echo "| $label | SKIP-no-bodyfile | 0 | $url | | |" >> "$o/_status.md"; continue; }
+              fi
               host=$(echo "$url" | sed -E 's#^https://([^/]+).*#\1#')
               if ! echo "$url" | grep -qE '^https://' || ! echo "$host" | grep -qiE '(\.(gov|us)|^(www\.)?(nmonesource\.com|ksrevisor\.org|oscn\.net|uaelegislation\.gov\.ae|laws\.boe\.gov\.sa))$'; then
                 echo "| $label | SKIP-not-official-host | 0 | $url | | |" >> "$o/_status.md"; continue; fi
               f="$o/$(printf '%s' "$label" | tr -c 'A-Za-z0-9._-' '_')"
-              code=$(curl -sS -L --retry 3 --retry-delay 5 --max-time 600 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36" -o "$f" -w '%{http_code}' "$url" || echo ERR)
+              UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
+              if [ "$method" = POST ]; then
+                code=$(curl -sS --retry 3 --retry-delay 10 --max-time 600 -A "$UA" -H 'Content-Type: application/json' --data-binary "@$bodyfile" -o "$f" -w '%{http_code}' "$url" || echo ERR)
+              else
+                code=$(curl -sS -L --retry 3 --retry-delay 10 --max-time 600 -A "$UA" -o "$f" -w '%{http_code}' "$url" || echo ERR)
+              fi
               size=$(stat -c %s "$f" 2>/dev/null || echo 0)
               title=$(head -c 200000 "$f" 2>/dev/null | tr '\n' ' ' | grep -oiE '<title>[^<]{0,80}' | head -1 | sed 's/<title>//I')
               flag=""; grep -qiE 'cf-challenge|Just a moment|captcha|Access Denied' "$f" 2>/dev/null && flag="CHALLENGE?"
               echo "| $label | $code | $size | $url | $title | $flag |" >> "$o/_status.md"
-              sleep 0.5
+              sleep "$DELAY"
             done
             (cd "$o" && zip -qr "../../zips/$L.zip" .)
             cp "$o/_status.md" "zips/$L.status.md"
