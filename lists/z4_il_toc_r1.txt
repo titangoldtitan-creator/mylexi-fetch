@@ -1,0 +1,3 @@
+IL_ilcs_r1 https://ilga.gov/legislation/ilcs/ilcs.asp
+IL_new_chapters https://www.ilga.gov/Legislation/ILCS/Chapters
+IL_root_r1 https://www.ilga.gov/
