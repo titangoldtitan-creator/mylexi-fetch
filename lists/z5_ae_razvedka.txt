@@ -1,0 +1,15 @@
+AE_list_en https://uaelegislation.gov.ae/en/legislations
+AE_list_en_p2 https://uaelegislation.gov.ae/en/legislations?page=2
+AE_list_ar https://uaelegislation.gov.ae/ar/legislations
+AE_sector47 https://uaelegislation.gov.ae/en/legislations?sector=47
+AE_4011_en https://uaelegislation.gov.ae/en/legislations/4011
+AE_4011_ar https://uaelegislation.gov.ae/ar/legislations/4011
+AE_4011_en_dl https://uaelegislation.gov.ae/en/legislations/4011/download
+AE_4011_ar_dl https://uaelegislation.gov.ae/ar/legislations/4011/download
+AE_1612_en https://uaelegislation.gov.ae/en/legislations/1612
+AE_1612_ar https://uaelegislation.gov.ae/ar/legislations/1612
+AE_1610_en https://uaelegislation.gov.ae/en/legislations/1610
+AE_1602_en https://uaelegislation.gov.ae/en/legislations/1602
+AE_terms_en https://uaelegislation.gov.ae/en/terms-and-conditions
+AE_robots https://uaelegislation.gov.ae/robots.txt
+AE_sitemap https://uaelegislation.gov.ae/sitemap.xml
