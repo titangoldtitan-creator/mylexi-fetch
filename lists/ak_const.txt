@@ -1,0 +1,5 @@
+AKC_ltgov_p64 https://ltgov.alaska.gov/?p=64
+AKC_akleg_pdf https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+AKC_akleg_docid2326 https://www.akleg.gov/basis/get_documents.asp?docid=2326
+AKC_elections_p4325 https://www.elections.alaska.gov/?p=4325
+AKC_citizens_guide https://basis.akleg.gov/docs/pdf/citizens_guide.pdf
