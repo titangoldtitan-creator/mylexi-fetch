@@ -1,0 +1,6 @@
+AL_page https://alaleg.gov/code-of-alabama
+AL_sec_1-1-1 https://alaleg.gov/code-of-alabama?section=1-1-1
+AL_const_page https://alaleg.gov/constitution
+AL_gql_schema https://alaleg.gov/graphql?query=%7B__schema%7BqueryType%7Bfields%7Bname%20args%7Bname%7D%7D%7D%7D%7D
+AL_gql_sec https://alaleg.gov/graphql?query=query%7BcodeOfAlabamaSection%28displayId%3A%221-1-1%22%29%7BdisplayId%20title%20content%20history%20effectiveDate%7D%7D
+AL_gql_schema_old https://alison.legislature.state.al.us/graphql?query=%7B__schema%7BqueryType%7Bfields%7Bname%20args%7Bname%7D%7D%7D%7D%7D
