@@ -1,0 +1,16 @@
+MA_const https://malegislature.gov/Laws/Constitution
+NC_const https://www.ncleg.gov/Laws/Constitution
+OH_const https://codes.ohio.gov/ohio-constitution
+OR_const https://www.oregonlegislature.gov/bills_laws/Pages/OrConst.aspx
+ID_const https://legislature.idaho.gov/statutesrules/idconst/
+KY_const https://apps.legislature.ky.gov/law/constitution
+NE_const https://nebraskalegislature.gov/laws/articles.php
+NH_const_nhgov https://www.nh.gov/glance/constitution.htm
+NH_const_gc https://gc.nh.gov/constitution/constitution.htm
+NV_const https://www.leg.state.nv.us/Const/NvConst.html
+RI_const https://webserver.rilegislature.gov/RiConstitution/
+GA_sos https://sos.ga.gov/page/georgia-constitution
+MS_sos https://www.sos.ms.gov/communications-publications/mississippi-constitution
+TN_sos https://sos.tn.gov/products/division-publications/tennessee-constitution
+ND_const https://www.ndlegis.gov/constit/
+US_const https://constitution.congress.gov/constitution/
