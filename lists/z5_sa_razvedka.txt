@@ -1,0 +1,11 @@
+SA_home https://laws.boe.gov.sa/
+SA_folders_main https://laws.boe.gov.sa/BoeLaws/Laws/
+SA_folder1 https://laws.boe.gov.sa/BoeLaws/Laws/Folders/1
+SA_folder2 https://laws.boe.gov.sa/BoeLaws/Laws/Folders/2
+SA_law_ar_councilmin https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/93e87aa7-f344-4711-b97c-a9a700f1662b/1
+SA_law_en_councilmin https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/93e87aa7-f344-4711-b97c-a9a700f1662b/2
+SA_law_ar_credit https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/63dc01a6-fc5c-4600-9171-a9a700f2d222/1
+SA_law_en_credit https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/63dc01a6-fc5c-4600-9171-a9a700f2d222/2
+SA_dl_sample https://laws.boe.gov.sa/Files/Download/?attId=1823de6b-2f2a-4d4e-8393-adbb010e55ec
+SA_robots https://laws.boe.gov.sa/robots.txt
+SA_terms https://laws.boe.gov.sa/BoeLaws/Laws/TermsOfUse
