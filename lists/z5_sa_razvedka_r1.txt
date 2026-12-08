@@ -1,0 +1,4 @@
+#delay 10
+SA_home https://laws.boe.gov.sa/
+SA_folders_main https://laws.boe.gov.sa/BoeLaws/Laws/
+SA_folder1 https://laws.boe.gov.sa/BoeLaws/Laws/Folders/1
