@@ -1,0 +1,14 @@
+HI_Vol01_Ch0001-0042F https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/
+HI_Vol02_Ch0046-0115 https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/
+HI_Vol03_Ch0121-0200D https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/
+HI_Vol04_Ch0201-0257 https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/
+HI_Vol05_Ch0261-0319 https://data.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/
+HI_Vol06_Ch0321-0344 https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/
+HI_Vol07_Ch0346-0398 https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/
+HI_Vol08_Ch0401-0429 https://data.capitol.hawaii.gov/hrscurrent/Vol08_Ch0401-0429/
+HI_Vol09_Ch0431-0435H https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/
+HI_Vol10_Ch0436-0474 https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/
+HI_Vol11_Ch0476-0490 https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/
+HI_Vol12_Ch0501-0588 https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/
+HI_Vol13_Ch0601-0676 https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/
+HI_Vol14_Ch0701-0853 https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/
