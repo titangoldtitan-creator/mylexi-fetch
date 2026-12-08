@@ -1,0 +1,2 @@
+CT_titles https://www.cga.ct.gov/current/pub/titles.htm
+CT_const https://www.cga.ct.gov/asp/Content/constitutions/CTConstitution.htm
