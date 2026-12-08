@@ -1,0 +1,6 @@
+#delay 5
+AL_TITLES POST https://alaleg.gov/graphql z4_al_titles.json
+AL_SCAFFOLD POST https://alaleg.gov/graphql z4_al_scaffold.json
+AL_SEC_1-1-1 POST https://alaleg.gov/graphql z4_al_sec_1-1-1.json
+AL_CONST_TITLES POST https://alaleg.gov/graphql z4_al_const_titles.json
+AL_CONST_SCAFFOLD POST https://alaleg.gov/graphql z4_al_const_scaffold.json

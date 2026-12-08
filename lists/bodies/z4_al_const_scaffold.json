@@ -1,0 +1,1 @@
+{"operationName": "ConstitutionScaffold", "query": "query ConstitutionScaffold { scaffold: constitutionScaffold }", "variables": {}}

@@ -1,0 +1,1 @@
+{"operationName": "codeOfAlabamaSection", "query": "query codeOfAlabamaSection($displayId: String!) { codesOfAlabama( where: { type: { eq: Section }, displayId: { eq: $displayId } } includeAllVersions: true ) { data { codeId displayId title content history effectiveDate } } codeOfAlabamaNeighbors(displayId: $displayId) { previous next } }", "variables": {"displayId": "1-1-1"}}

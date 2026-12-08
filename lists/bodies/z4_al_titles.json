@@ -1,0 +1,1 @@
+{"operationName": "codeOfAlabamaTitles", "query": "query codeOfAlabamaTitles { titles: codeOfAlabamaTitles }", "variables": {}}
