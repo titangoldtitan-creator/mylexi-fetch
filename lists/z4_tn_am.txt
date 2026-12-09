@@ -1,0 +1,12 @@
+#delay 2
+TN_results_20261103_byoffice https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyOffice.pdf
+TN_sjr0919_113 https://publications.tnsosfiles.com/acts/113/resolutions/sjr0919.pdf
+TN_sjr0025_114 https://publications.tnsosfiles.com/acts/114/resolutions/sjr0025.pdf
+TN_hjr0081_113 https://publications.tnsosfiles.com/acts/113/resolutions/hjr0081.pdf
+TN_sjr0001_114 https://publications.tnsosfiles.com/acts/114/resolutions/sjr0001.pdf
+TN_hjr0094_113 https://publications.tnsosfiles.com/acts/113/resolutions/hjr0094.pdf
+TN_sjr0009_114 https://publications.tnsosfiles.com/acts/114/resolutions/sjr0009.pdf
+TN_sos_results_page https://sos.tn.gov/elections/results
+TN_sos_2026_amendments https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments
+TN_sos_2024_amendments_guess https://sos.tn.gov/elections/announcements/2024-proposed-constitutional-amendments
+TN_bluebook_2025_26 https://publications.tnsosfiles.com/pub/blue_book/25-26/25-26_TennesseeState.pdf
