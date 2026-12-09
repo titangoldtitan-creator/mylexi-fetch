@@ -41,7 +41,7 @@ jobs:
                 [ -f "$bodyfile" ] || { echo "| $label | SKIP-no-bodyfile | 0 | $url | | |" >> "$o/_status.md"; continue; }
               fi
               host=$(echo "$url" | sed -E 's#^https://([^/]+).*#\1#')
-              if ! echo "$url" | grep -qE '^https://' || ! echo "$host" | grep -qiE '(\.(gov|us)|^(www\.)?(nmonesource\.com|ksrevisor\.org|oscn\.net|uaelegislation\.gov\.ae|laws\.boe\.gov\.sa))$'; then
+              if ! echo "$url" | grep -qE '^https://' || ! echo "$host" | grep -qiE '(\.(gov|us)|^(www\.)?(nmonesource\.com|ksrevisor\.org|oscn\.net|uaelegislation\.gov\.ae|laws\.boe\.gov\.sa|publications\.tnsosfiles\.com))$'; then
                 echo "| $label | SKIP-not-official-host | 0 | $url | | |" >> "$o/_status.md"; continue; fi
               f="$o/$(printf '%s' "$label" | tr -c 'A-Za-z0-9._-' '_')"
               UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
