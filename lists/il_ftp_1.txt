@@ -1,0 +1,4 @@
+IL_FTP_www https://www.ilga.gov/ftp/ILCS/
+IL_FTP_readme https://www.ilga.gov/ftp/ILCS/aReadMe/aReadMe.txt
+IL_FTP_lrb https://lrb.ilga.gov/ftp/ILCS/
+IL_FTP_my https://my.ilga.gov/ftp/ILCS/
