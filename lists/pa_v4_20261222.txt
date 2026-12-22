@@ -1,0 +1,8 @@
+PA_V4_18 https://www.palegis.us/statutes/consolidated/view-statute?97&iFrame=true&txtType=HTM&ttl=18
+PA_V4_34 https://www.palegis.us/statutes/consolidated/view-statute?97&iFrame=true&txtType=HTM&ttl=34
+PA_V4_35 https://www.palegis.us/statutes/consolidated/view-statute?97&iFrame=true&txtType=HTM&ttl=35
+PA_V4_42 https://www.palegis.us/statutes/consolidated/view-statute?97&iFrame=true&txtType=HTM&ttl=42
+PA_V4_53 https://www.palegis.us/statutes/consolidated/view-statute?97&iFrame=true&txtType=HTM&ttl=53
+PA_V4_58 https://www.palegis.us/statutes/consolidated/view-statute?97&iFrame=true&txtType=HTM&ttl=58
+PA_V4_65 https://www.palegis.us/statutes/consolidated/view-statute?97&iFrame=true&txtType=HTM&ttl=65
+PA_V4_75 https://www.palegis.us/statutes/consolidated/view-statute?97&iFrame=true&txtType=HTM&ttl=75
