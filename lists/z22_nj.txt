@@ -1,0 +1,2 @@
+NJS_README https://pub.njleg.gov/statutes/_READ_ME.txt
+NJS_STATUTES https://pub.njleg.gov/statutes/STATUTES-TEXT.zip
