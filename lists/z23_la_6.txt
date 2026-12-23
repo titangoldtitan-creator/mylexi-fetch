@@ -1,0 +1,3 @@
+LA_CONST_CAND_206415 https://legis.la.gov/Legis/Law.aspx?d=206415
+LA_CONST_ART3_SENATE https://senate.legis.la.gov/Documents/Constitution/Article3.htm
+LA_CONST_PDF_SENATE https://senate.la.gov/Documents/LAConstitution.pdf
