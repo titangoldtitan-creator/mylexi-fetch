@@ -1,0 +1,7 @@
+LA_ACTNUM_25RS https://www.legis.la.gov/legis/ActNumbers.aspx?sid=25RS
+LA_ACTNUM_26RS https://www.legis.la.gov/legis/ActNumbers.aspx?sid=26RS
+LA_BILLS2ACTS_25RS https://www.legis.la.gov/legis/BillsToActs.aspx?sid=25RS
+LA_BILLS2ACTS_26RS https://www.legis.la.gov/legis/BillsToActs.aspx?sid=26RS
+LA_ACTINDEX_25RS https://legis.la.gov/LegisDocs/billindex/25RSactindex.pdf
+LA_ACTINDEX_26RS https://legis.la.gov/LegisDocs/billindex/26RSactindex.pdf
+LA_ACT_2025_194 https://www.legis.la.gov/legis/ViewDocument.aspx?d=1425121
