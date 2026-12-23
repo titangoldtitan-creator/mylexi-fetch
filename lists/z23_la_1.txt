@@ -1,0 +1,3 @@
+LA_TOC_RS https://legis.la.gov/legis/Laws_Toc.aspx?folder=75
+LA_TOC_ROOT https://legis.la.gov/legis/LawsContents.aspx
+LA_TOC_RS9 https://legis.la.gov/legis/Laws_Toc.aspx?folder=83&title=9
