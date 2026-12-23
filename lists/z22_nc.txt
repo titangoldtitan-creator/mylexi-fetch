@@ -1,0 +1,13 @@
+NC_ch_1 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_1.html
+NC_ch_1C https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_1C.html
+NC_ch_6 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_6.html
+NC_ch_20 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_20.html
+NC_ch_25A https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_25A.html
+NC_ch_42 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_42.html
+NC_ch_49 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_49.html
+NC_ch_50 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_50.html
+NC_ch_50B https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_50B.html
+NC_ch_52 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_52.html
+NC_ch_75 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_75.html
+NC_ch_95 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_95.html
+NC_ch_96 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_96.html
