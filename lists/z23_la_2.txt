@@ -1,0 +1,13 @@
+LA_TOC_RS13 https://legis.la.gov/legis/Laws_Toc.aspx?folder=75&title=13
+LA_TOC_RS13_f83 https://legis.la.gov/legis/Laws_Toc.aspx?folder=83&title=13
+LA_TOC_RS14 https://legis.la.gov/legis/Laws_Toc.aspx?folder=75&title=14
+LA_TOC_RS14_f83 https://legis.la.gov/legis/Laws_Toc.aspx?folder=83&title=14
+LA_TOC_RS23 https://legis.la.gov/legis/Laws_Toc.aspx?folder=75&title=23
+LA_TOC_RS23_f83 https://legis.la.gov/legis/Laws_Toc.aspx?folder=83&title=23
+LA_TOC_RS32 https://legis.la.gov/legis/Laws_Toc.aspx?folder=75&title=32
+LA_TOC_RS32_f83 https://legis.la.gov/legis/Laws_Toc.aspx?folder=83&title=32
+LA_TOC_RS51 https://legis.la.gov/legis/Laws_Toc.aspx?folder=75&title=51
+LA_TOC_RS51_f83 https://legis.la.gov/legis/Laws_Toc.aspx?folder=83&title=51
+LA_TOC_CC https://legis.la.gov/legis/Laws_Toc.aspx?folder=67&level=Parent
+LA_TOC_CCP https://legis.la.gov/legis/Laws_Toc.aspx?folder=68&level=Parent
+LA_TOC_CHC https://legis.la.gov/legis/Laws_Toc.aspx?folder=71&level=Parent
